@@ -1,0 +1,7 @@
+﻿  UnitTest8.1.2.cpp
+C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.рек\lab_8.1.рек\lab_08_1_рек.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest8.1.2.cpp')
+      C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.рек\lab_8.1.рек\lab_08_1_рек.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+  UnitTest8.1.2.vcxproj -> C:\Users\AdminP\Desktop\Звіти і ЛР\АП\8 тема\lab_8.1.рек\x64\Debug\UnitTest8.1.2.dll

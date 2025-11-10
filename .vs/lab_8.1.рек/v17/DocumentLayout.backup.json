@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{85C0A531-04F6-B2B6-4953-0DB5A05DA05B}|UnitTest8.1.2\\UnitTest8.1.2.vcxproj|C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\UnitTest8.1.2\\UnitTest8.1.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{85C0A531-04F6-B2B6-4953-0DB5A05DA05B}|UnitTest8.1.2\\UnitTest8.1.2.vcxproj|solutionrelative:UnitTest8.1.2\\UnitTest8.1.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FC3E7F4-57DE-4A7A-82A9-12FA729A86FC}|lab_8.1.\u0440\u0435\u043A\\lab_8.1.\u0440\u0435\u043A.vcxproj|C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\lab_8.1.\u0440\u0435\u043A\\lab_08_1_\u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1FC3E7F4-57DE-4A7A-82A9-12FA729A86FC}|lab_8.1.\u0440\u0435\u043A\\lab_8.1.\u0440\u0435\u043A.vcxproj|solutionrelative:lab_8.1.\u0440\u0435\u043A\\lab_08_1_\u0440\u0435\u043A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest8.1.2.cpp",
+              "DocumentMoniker": "C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\UnitTest8.1.2\\UnitTest8.1.2.cpp",
+              "RelativeDocumentMoniker": "UnitTest8.1.2\\UnitTest8.1.2.cpp",
+              "ToolTip": "C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\UnitTest8.1.2\\UnitTest8.1.2.cpp",
+              "RelativeToolTip": "UnitTest8.1.2\\UnitTest8.1.2.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T10:41:32.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab_08_1_\u0440\u0435\u043A.cpp",
+              "DocumentMoniker": "C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\lab_8.1.\u0440\u0435\u043A\\lab_08_1_\u0440\u0435\u043A.cpp",
+              "RelativeDocumentMoniker": "lab_8.1.\u0440\u0435\u043A\\lab_08_1_\u0440\u0435\u043A.cpp",
+              "ToolTip": "C:\\Users\\AdminP\\Desktop\\\u0417\u0432\u0456\u0442\u0438 \u0456 \u041B\u0420\\\u0410\u041F\\8 \u0442\u0435\u043C\u0430\\lab_8.1.\u0440\u0435\u043A\\lab_8.1.\u0440\u0435\u043A\\lab_08_1_\u0440\u0435\u043A.cpp*",
+              "RelativeToolTip": "lab_8.1.\u0440\u0435\u043A\\lab_08_1_\u0440\u0435\u043A.cpp*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T10:27:37.4Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
